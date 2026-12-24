@@ -1,0 +1,13 @@
+[package]
+name = "ascii-surf"
+version = "0.1.0"
+edition = "2024"
+description = "Animated ocean waves on a terminal beach, with Unicode Braille and Kitty graphics renderers"
+license = "MIT"
+repository = "https://github.com/TTyChud/ascii-surf"
+keywords = ["terminal", "animation", "ascii", "kitty", "waves"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+base64 = "0.22"
+crossterm = "0.29"
